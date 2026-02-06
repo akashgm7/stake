@@ -1,0 +1,93 @@
+[debug] [2026-02-06T09:33:49.281Z] ----------------------------------------------------------------------
+[debug] [2026-02-06T09:33:49.283Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\HP\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting --project stake-clone-casino
+[debug] [2026-02-06T09:33:49.283Z] CLI Version:   15.5.1
+[debug] [2026-02-06T09:33:49.283Z] Platform:      win32
+[debug] [2026-02-06T09:33:49.283Z] Node Version:  v24.13.0
+[debug] [2026-02-06T09:33:49.283Z] Time:          Fri Feb 06 2026 15:03:49 GMT+0530 (India Standard Time)
+[debug] [2026-02-06T09:33:49.283Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-02-06T09:33:50.453Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-06T09:33:50.454Z] > authorizing via signed-in user (akashrocks843@gmail.com)
+[debug] [2026-02-06T09:33:50.454Z] [iam] checking project stake-clone-casino for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-02-06T09:33:50.454Z] Checked if tokens are valid: true, expires at: 1770373403040
+[debug] [2026-02-06T09:33:50.454Z] Checked if tokens are valid: true, expires at: 1770373403040
+[debug] [2026-02-06T09:33:50.455Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/stake-clone-casino:testIamPermissions [none]
+[debug] [2026-02-06T09:33:50.455Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/stake-clone-casino:testIamPermissions  x-goog-user-project=stake-clone-casino
+[debug] [2026-02-06T09:33:50.455Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/stake-clone-casino:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-02-06T09:33:52.139Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/stake-clone-casino:testIamPermissions 200
+[debug] [2026-02-06T09:33:52.139Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/stake-clone-casino:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-02-06T09:33:52.139Z] Checked if tokens are valid: true, expires at: 1770373403040
+[debug] [2026-02-06T09:33:52.139Z] Checked if tokens are valid: true, expires at: 1770373403040
+[debug] [2026-02-06T09:33:52.139Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/stake-clone-casino [none]
+[debug] [2026-02-06T09:33:52.927Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/stake-clone-casino 200
+[debug] [2026-02-06T09:33:52.927Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/stake-clone-casino {"projectId":"stake-clone-casino","projectNumber":"415590121178","displayName":"Stake Clone Casino","name":"projects/stake-clone-casino","resources":{"hostingSite":"stake-clone-casino"},"state":"ACTIVE","etag":"1_4165d235-4885-4c15-9827-aa87b15074c2"}
+[debug] [2026-02-06T09:33:54.492Z] Checked if tokens are valid: true, expires at: 1770373403040
+[debug] [2026-02-06T09:33:54.492Z] Checked if tokens are valid: true, expires at: 1770373403040
+[debug] [2026-02-06T09:33:54.492Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/stake-clone-casino/sites pageToken=&pageSize=10
+[debug] [2026-02-06T09:33:57.166Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/stake-clone-casino/sites 200
+[debug] [2026-02-06T09:33:57.166Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/stake-clone-casino/sites {"sites":[{"name":"projects/stake-clone-casino/sites/stake-clone-casino","defaultUrl":"https://stake-clone-casino.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2026-02-06T09:33:57.167Z] Checked if tokens are valid: true, expires at: 1770373403040
+[debug] [2026-02-06T09:33:57.167Z] Checked if tokens are valid: true, expires at: 1770373403040
+[debug] [2026-02-06T09:33:57.167Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/stake-clone-casino/sites 
+[debug] [2026-02-06T09:33:57.653Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/stake-clone-casino/sites 200
+[debug] [2026-02-06T09:33:57.653Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/stake-clone-casino/sites {"sites":[{"name":"projects/stake-clone-casino/sites/stake-clone-casino","defaultUrl":"https://stake-clone-casino.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2026-02-06T09:33:57.653Z] Checked if tokens are valid: true, expires at: 1770373403040
+[debug] [2026-02-06T09:33:57.653Z] Checked if tokens are valid: true, expires at: 1770373403040
+[debug] [2026-02-06T09:33:57.653Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/stake-clone-casino/webApps/-/config [none]
+[debug] [2026-02-06T09:33:59.028Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/stake-clone-casino/webApps/-/config 200
+[debug] [2026-02-06T09:33:59.029Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/stake-clone-casino/webApps/-/config {"projectId":"stake-clone-casino","appId":"1:415590121178:web:eafc56a97e1027d0f96fe3","storageBucket":"stake-clone-casino.firebasestorage.app","apiKey":"AIzaSyBMGfTEXjA2012cCS4d1qYv21zCCgOVLN4","authDomain":"stake-clone-casino.firebaseapp.com","messagingSenderId":"415590121178","projectNumber":"415590121178","version":"2"}
+[info] 
+   Thank you for trying our early preview of Next.js support on Firebase Hosting.
+   During the preview, support is best-effort and breaking changes can be expected. Proceed with caution.
+   The integration is known to work with Next.js version 12 - 15.0. You may encounter errors.
+
+   Documentation: https://firebase.google.com/docs/hosting/frameworks/nextjs
+   File a bug: https://github.com/firebase/firebase-tools/issues/new?template=bug_report.md
+   Submit a feature request: https://github.com/firebase/firebase-tools/issues/new?template=feature_request.md
+
+   We'd love to learn from you. Express your interest in helping us shape the future of Firebase Hosting: https://goo.gle/41enW5X
+
+[debug] [2026-02-06T09:34:02.874Z] Checked if tokens are valid: true, expires at: 1770373403040
+[debug] [2026-02-06T09:34:02.874Z] Checked if tokens are valid: true, expires at: 1770373403040
+[debug] [2026-02-06T09:34:02.874Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/stake-clone-casino/sites/stake-clone-casino [none]
+[debug] [2026-02-06T09:34:04.530Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/stake-clone-casino/sites/stake-clone-casino 200
+[debug] [2026-02-06T09:34:04.530Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/stake-clone-casino/sites/stake-clone-casino {"name":"projects/stake-clone-casino/sites/stake-clone-casino","defaultUrl":"https://stake-clone-casino.web.app","type":"DEFAULT_SITE"}
+[info] ▲ Next.js 16.1.6 (Turbopack)
+
+[info] - Environments: .env.local
+
+
+[info]   Creating an optimized production build ...
+
+[info] ✓ Compiled successfully in 2.4s
+
+[info]   Running TypeScript ...
+
+[info]   Collecting page data using 11 workers ...
+
+[info]   Generating static pages using 11 workers (0/11) ...
+
+[info] 
+<--- Last few GCs --->
+26[15660:000002463C69E000]     8850 ms: Mark-Compact (reduce) 3985.8 (3989.1) -> 3985.6 (3988.9) MB, pooled: 0 MB, 510.27 / 0.00 ms  (+ 3.0 ms in 1 steps since start of marking, biggest step 3.0 ms, walltime since start of marking 516 ms) (average mu = 0.27[15660:000002463C69E000]     9981 ms: Mark-Compact (reduce) 4040.0 (4043.1) -> 4040.0 (4043.1) MB, pooled: 0 MB, 928.46 / 0.00 ms  (+ 2.9 ms in 1 steps since start of marking, biggest step 2.9 ms, walltime since start of marking 933 ms) (average mu = 0.22
+FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+
+[info]  1: 00007FF6B17DAE1F node::OnFatalError+1343
+ 2: 00007FF6B24237B7 v8::Function::NewInstance+423
+ 3: 00007FF6B2223E77 v8::base::AddressSpaceReservation::AddressSpaceReservation+322071
+ 4: 00007FF6B2227B84 v8::base::AddressSpaceReservation::AddressSpaceReservation+337700
+ 5: 00007FF6B2236B1C v8::internal::StrongRootAllocatorBase::deallocate_impl+16604
+ 6: 00007FF6B223635B v8::internal::StrongRootAllocatorBase::deallocate_impl+14619
+ 7: 00007FF6B369EBED v8::base::UnsignedDivisionByConstant<unsigned __int64>+2791309
+ 8: 00007FF6B2221940 v8::base::AddressSpaceReservation::AddressSpaceReservation+312544
+ 9: 00007FF6B22A5619 v8::Unlocker::~Unlocker+9273
+10: 00007FF6B1E1B1C2 v8::String::Utf8Value::~Utf8Value+142210
+11: 00000246745F733A 
+
+[info] ⨯ Next.js build worker exited with code: 134 and signal: null
+
+[debug] [2026-02-06T09:34:21.425Z] Error: ENOENT: no such file or directory, open 'C:\Users\HP\Desktop\AntiGravity\stake\.next\export-marker.json'
+[error] 
+[error] Error: An unexpected error has occurred.
